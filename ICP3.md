@@ -6,8 +6,11 @@ Bonus points:
 1.Breadth First Search and Depth First Search in Graph using Map Reduce?
 
 Features:
- Code:
+Input: 
+[m matrix](https://github.com/Anushad4/Hadoop-spark/blob/master/icp3/multiply/input/m)
+[n matrix](https://github.com/Anushad4/Hadoop-spark/blob/master/icp3/multiply/input/n)
 
+Code:
 Main java file:
 If input elements are not greater than or equal to 2 then display an error message.Creating configuration object to set dimensions as m,n,p.creating a java object as job to hold inputformat,outformat,mapper class,reducer class.... 
 
@@ -18,12 +21,14 @@ Reducer java file:
 In this file,By using hashmap creating two matrices as A and B as shuffle phase.and adding the sum of products that were taken as input from map phase.
 
 Output:
+[output image](https://github.com/Anushad4/Hadoop-spark/blob/master/icp3/multiply/output/part-r-00000)
 
 Limitations:
 If we remove split method,it displays an error.
  
 References:
 http://www.ehadoopinfo.com/2017/10/mr5-matrix-multiplication-using.html
+https://lendap.wordpress.com/2015/02/16/matrix-multiplication-with-mapreduce/
 
 
 
