@@ -44,6 +44,8 @@ regexp_extract function in hive returns the matching text item in the string or 
 -->regexp_extract(string subject, string pattern, int index);
 instr function in hive to return the first occurance of the substring in your string
 -->select instr(string str, string substr);
+![](https://github.com/Anushad4/Hadoop-spark/blob/master/icp5/task3/pattern%20command.png)
+![](https://github.com/Anushad4/Hadoop-spark/blob/master/icp5/task3/pattern.%202%20query.png)
 
 Configurations:
 I have used different queries to perform intuitive queries.
