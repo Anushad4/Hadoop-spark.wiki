@@ -29,6 +29,4 @@ I didnt change anything....just followed tutorialspoint.
 Limitations:I have faced little bit tricky in changing schema for films dataset.
 
 Referneces:
-https://www.tutorialspoint.com/apache_solr/apache_solr_search_engine_basics.html
-
-
+https://www.tutorialspoint.com/apache_solr/apache_solr_search_engine_basics.htm
