@@ -33,6 +33,10 @@ OUTPUTS:
 
 Limitations:
 I faced difficulty in inverted index concept.
+
+Videolink:
+https://youtu.be/yk4q72aNhpw
+
 References:
 https://stdatalabs.com/2017/02/mapreduce-vs-spark-secondary-sor/
 https://www.quora.com/What-is-secondary-sort-in-Hadoop-and-how-does-it-work
