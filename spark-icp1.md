@@ -22,8 +22,8 @@ OUTPUTS:
 
 task2:
 I have used transformations as MAP,GROUPBYKEY,SORTBYKEY and actions as FOREACH.
-![CODE](https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp1/WordCount_Latest/src/main/scala/secondarysort.scala)
-![INPUT FOR TASK2](https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp1/WordCount_Latest/input2.txt)
+
+CODE:
 
 OUTPUTS:
 ![](https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp1/WordCount_Latest/Output7/part-00000)
