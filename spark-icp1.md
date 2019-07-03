@@ -7,9 +7,12 @@ Looking at the word count example above, count the frequency of characters Imple
 Features:
 task1 and bonus:
 I have used transformations as MAP,FLATMAP,FILTER,SORTBYKEY....and actions as COLLECT,COUNT
-![CODE](https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp1/WordCount_Latest/src/main/scala/charcount.scala)
-![INPUT FOR TASK1](https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp1/WordCount_Latest/input.txt)
-![](https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp1/WordCount_Latest/input1)
+
+CODE:
+![](https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp1/task1%20code.png)
+
+INPUT:
+![](https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp1/input%20for.%20task1.png)
 
 OUTPUTS:
 ![](https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp1/char1.png)
