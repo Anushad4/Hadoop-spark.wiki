@@ -24,7 +24,10 @@ task2:
 I have used transformations as MAP,GROUPBYKEY,SORTBYKEY and actions as FOREACH.
 
 CODE:
+![](https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp1/code%20for%20task2.png)
 
+INPUT:
+![](https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp1/input%20for%20task2.png)
 OUTPUTS:
 ![](https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp1/WordCount_Latest/Output7/part-00000)
 
