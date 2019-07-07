@@ -12,7 +12,7 @@ code:
 ![](https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp2/src/main/scala/outputs/merge%20sort%20output.png)
 
 Task2:
-BFS:
+BFS:Here is the code for bfs, when i BFS(1,g)indicates that from vertix 1 to end  vertix by using graph..as output.
 ![](https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp2/src/main/scala/outputs/bfs%20code.png)
 ![](https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp2/src/main/scala/outputs/bfs%20output.png)
 
