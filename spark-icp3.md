@@ -67,7 +67,7 @@ output:
 
 Bonus:
 1.code for parseline mdethod
-https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp3/screenshots/bonus.png
+![](https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp3/screenshots/bonus.png)
 output:
 ![](https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp3/screenshots/bonus%20output.png)
 
