@@ -40,7 +40,7 @@ output:
 ![](https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp3/screenshots/duplicates%20output.png)
 
 query4:union of 2 dataframes
-https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp3/screenshots/removing%20duplicates.png
+![](https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp3/screenshots/removing%20duplicates.png)
 output:
 ![](https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp3/screenshots/union%20output.png)
 
@@ -54,7 +54,7 @@ Task2:
 1.join query:
 ![](https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp3/screenshots/join%20query.png)
 output:
-https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp3/screenshots/joinquery%20output.png
+![](https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp3/screenshots/joinquery%20output.png)
 
 2.aggregate functions:
 ![](https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp3/screenshots/Aggregate%20functions%20query.png)
