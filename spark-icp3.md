@@ -36,8 +36,8 @@ query2:
 
 query3:duplicates removing
 ![](https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp3/screenshots/removing%20duplicates.png)
-output
-https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp3/screenshots/duplicates%20output.png
+output:
+![](https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp3/screenshots/duplicates%20output.png)
 
 query4:union of 2 dataframes
 https://github.com/Anushad4/Hadoop-spark/blob/master/spark%20icp3/screenshots/removing%20duplicates.png
