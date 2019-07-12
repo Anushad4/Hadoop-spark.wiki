@@ -23,3 +23,6 @@ references:
 https://www.quora.com/Can-we-read-data-from-local-Linux-non-HDFS-folder-for-spark-streaming
 
 https://alvinalexander.com/scala/how-to-open-read-text-files-in-scala-cookbook-examples
+
+videolink:
+https://youtu.be/xJmNqkcldlc
